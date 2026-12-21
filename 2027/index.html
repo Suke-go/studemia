@@ -7,6 +7,8 @@
 <title>Studemia 2027</title>
 <meta name="description" content="Studemia 2027 — 2027年8月18日–19日、タカオネ（東京都八王子市）にて開催">
 
+<link rel="icon" type="image/png" href="img/tiles/hero.png">
+
 <!-- Fonts -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -55,6 +57,8 @@
 
   html { scroll-behavior: smooth; }
 
+  html, body { height: auto !important; overflow: visible !important; }
+  body { overflow-x: clip !important; }
   body {
     user-select: text;
     line-height: 1.85;
@@ -64,7 +68,7 @@
   a { color: inherit; }
 
   .pixel-tag {
-    font-family: 'Press Start 2P', cursive;
+    font-family: 'Press Start 2P', 'DotGothic16', monospace;
   }
 
   /* ── Layout shell ── */
@@ -74,7 +78,7 @@
   .divider hr { border: none; border-top: 4px dashed var(--line); opacity: .5; }
 
   .section-label {
-    font-family: 'Press Start 2P', cursive;
+    font-family: 'Press Start 2P', 'DotGothic16', monospace;
     font-size: 10px;
     letter-spacing: .1em;
     color: var(--accent-2);
@@ -99,7 +103,7 @@
     backdrop-filter: blur(6px);
   }
   .nav-inner {
-    max-width: 900px; margin: 0 auto; padding: 0 20px;
+    max-width: 1120px; margin: 0 auto; padding: 0 20px;
     height: 64px; display: flex; align-items: center; justify-content: space-between;
   }
   .logo { display: flex; align-items: center; gap: 10px; text-decoration: none; }
@@ -108,9 +112,9 @@
     font-family: var(--font-head); font-weight: 700; font-size: 14px;
     letter-spacing: .08em; color: var(--text);
   }
-  .nav-links { display: flex; gap: 20px; list-style: none; flex-wrap: wrap; }
+  .nav-links { display: flex; gap: 14px; list-style: none; flex-wrap: nowrap; white-space: nowrap; }
   .nav-links a {
-    font-family: 'Press Start 2P', cursive; font-size: 9px;
+    font-family: 'Press Start 2P', 'DotGothic16', monospace; font-size: 9px;
     letter-spacing: .04em; color: var(--text-dim); text-decoration: none;
     transition: color .15s;
   }
@@ -118,7 +122,7 @@
   .nav-toggle {
     display: none; min-width: 44px; min-height: 40px;
     background: var(--panel-2); color: var(--text);
-    font-family: 'Press Start 2P', cursive; font-size: 9px;
+    font-family: 'Press Start 2P', 'DotGothic16', monospace; font-size: 9px;
     box-shadow: inset 0 0 0 3px var(--px);
   }
 
@@ -176,7 +180,7 @@
     box-shadow: inset 0 0 0 4px var(--px), inset 0 0 0 8px var(--px-l), inset 0 0 0 12px var(--px), 0 14px 0 rgba(0,0,0,.35);
   }
   .draft-badge {
-    font-family: 'Press Start 2P', cursive; font-size: 9px;
+    font-family: 'Press Start 2P', 'DotGothic16', monospace; font-size: 9px;
     letter-spacing: .08em; color: #0b0d12;
     background: var(--xp);
     padding: 6px 14px;
@@ -217,7 +221,7 @@
     box-shadow: inset 0 0 0 2px var(--px);
   }
   .hero-meta .m-tag .m-k {
-    font-family: 'Press Start 2P', cursive; font-size: 8px; color: var(--accent-2); letter-spacing: .1em;
+    font-family: 'Press Start 2P', 'DotGothic16', monospace; font-size: 8px; color: var(--accent-2); letter-spacing: .1em;
   }
   .hero-meta .m-tag .m-v {
     font-family: var(--font-head); font-size: 14px; color: var(--text);
@@ -235,7 +239,7 @@
   .menu-item:hover { background: rgba(255,255,255,.06); }
   .menu-item .cursor {
     flex: none; width: 14px;
-    font-family: 'Press Start 2P', cursive; font-size: 10px; color: var(--accent);
+    font-family: 'Press Start 2P', 'DotGothic16', monospace; font-size: 10px; color: var(--accent);
     opacity: 0;
   }
   .menu-item.primary .cursor { opacity: 1; animation: cursorBlink .8s steps(2) infinite; }
@@ -243,7 +247,7 @@
 
   .hero-scroll {
     margin-top: 14px;
-    font-family: 'Press Start 2P', cursive; font-size: 9px; color: var(--text-dim);
+    font-family: 'Press Start 2P', 'DotGothic16', monospace; font-size: 9px; color: var(--text-dim);
     animation: bob 1.4s ease-in-out infinite;
   }
   @keyframes bob { 0%,100% { transform: translateY(0); } 50% { transform: translateY(6px); } }
@@ -271,7 +275,7 @@
   /* ── Pillars (concept) ── */
   .pillars { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 16px; }
   .pillar { padding: 20px; background: var(--panel-2); box-shadow: inset 0 0 0 3px var(--px); }
-  .pillar .p-num { font-family: 'Press Start 2P', cursive; font-size: 10px; color: var(--accent-2); margin-bottom: 8px; }
+  .pillar .p-num { font-family: 'Press Start 2P', 'DotGothic16', monospace; font-size: 10px; color: var(--accent-2); margin-bottom: 8px; }
   .pillar h3 { font-family: var(--font-head); font-size: 15px; margin-bottom: 10px; color: var(--text); }
   .pillar p { font-size: 13.5px; color: var(--text-dim); line-height: 1.85; }
 
@@ -313,7 +317,7 @@
   .q-item { cursor: default; }
   .q-item .q-sub { display: block; font-size: 13px; color: #b7bcc9; margin-top: 3px; }
   .q-status {
-    font-family: 'Press Start 2P', cursive; font-size: 10px; letter-spacing: .06em;
+    font-family: 'DotGothic16', monospace; font-size: 13px; letter-spacing: .04em;
     color: var(--accent); background: transparent; padding: 6px 10px;
     border: 2px dashed var(--accent);
   }
@@ -321,7 +325,7 @@
   /* ── TBA panel ── */
   .tba-panel { text-align: center; padding: 44px 24px; }
   .tba-panel .tba-badge {
-    display: inline-block; font-family: 'Press Start 2P', cursive; font-size: 10px;
+    display: inline-block; font-family: 'Press Start 2P', 'DotGothic16', monospace; font-size: 10px;
     color: #0b0d12; background: var(--accent); padding: 8px 18px;
     clip-path: var(--slot-shape); margin-bottom: 14px;
   }
@@ -340,7 +344,7 @@
   }
   .party-card .p-badge img { width: 100%; height: 100%; object-fit: cover; image-rendering: pixelated; }
   .party-card .p-info .p-role {
-    font-family: 'Press Start 2P', cursive; font-size: 8px; letter-spacing: .06em;
+    font-family: 'Press Start 2P', 'DotGothic16', monospace; font-size: 8px; letter-spacing: .06em;
     color: var(--accent-2); margin-bottom: 6px;
   }
   .party-card .p-info .p-name { font-family: var(--font-head); font-size: 15px; color: var(--text); margin-bottom: 4px; }
@@ -376,7 +380,7 @@
   }
   .item-row summary::-webkit-details-marker { display: none; }
   .item-row summary::before {
-    content: '▶'; font-family: 'Press Start 2P', cursive; font-size: 9px; color: var(--accent);
+    content: '▶'; font-family: 'Press Start 2P', 'DotGothic16', monospace; font-size: 9px; color: var(--accent);
     margin-right: 2px; display: inline-block; transition: transform .15s;
   }
   .item-row[open] summary::before { transform: rotate(90deg); }
@@ -411,7 +415,7 @@
   .chest-cta a:hover { background: var(--accent); color: #12142a; }
   .sponsor-note {
     margin-top: 16px; text-align: center;
-    font-family: 'Press Start 2P', cursive; font-size: 9px;
+    font-family: 'Press Start 2P', 'DotGothic16', monospace; font-size: 9px;
     color: var(--text-dim); letter-spacing: .04em; line-height: 2;
   }
 
@@ -449,7 +453,7 @@
     margin: 0; font-size: 13.5px; line-height: 1.85; color: var(--text-dim);
   }
   .voice .voice-note {
-    margin-top: 10px; font-family: 'Press Start 2P', cursive; font-size: 8px;
+    margin-top: 10px; font-family: 'Press Start 2P', 'DotGothic16', monospace; font-size: 8px;
     letter-spacing: .06em; color: var(--accent-2);
   }
 
@@ -463,17 +467,17 @@
   }
   .archive-links a:hover { box-shadow: inset 0 0 0 3px var(--px), inset 0 0 0 5px var(--xp); }
   .archive-links .a-name { font-family: var(--font-head); font-size: 14px; color: var(--text); }
-  .archive-links .a-arrow { font-family: 'Press Start 2P', cursive; font-size: 11px; color: var(--xp); }
+  .archive-links .a-arrow { font-family: 'Press Start 2P', 'DotGothic16', monospace; font-size: 11px; color: var(--xp); }
 
   /* ── Footer ── */
   footer {
     text-align: center; padding: 60px 24px 40px;
-    font-family: 'Press Start 2P', cursive; font-size: 8px;
+    font-family: 'Press Start 2P', 'DotGothic16', monospace; font-size: 8px;
     color: var(--text-dim); letter-spacing: .06em; line-height: 2.4;
   }
   footer a { color: var(--accent-2); }
 
-  @media (max-width: 720px) {
+  @media (max-width: 1060px) {
     .nav-links {
       position: absolute; top: 64px; left: 0; right: 0;
       flex-direction: column; gap: 0;
@@ -484,8 +488,8 @@
     .nav-links.open { max-height: 480px; }
     .nav-links li { padding: 14px 20px; border-bottom: 1px solid var(--line); }
     .nav-toggle { display: block; }
-    .dialogue { flex-direction: column; }
   }
+  @media (max-width: 720px) { .dialogue { flex-direction: column; } }
 
   @media (prefers-reduced-motion: reduce) {
     *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
@@ -499,6 +503,165 @@
   .venue-map iframe { width: 100%; height: 260px; border: 0; margin-top: 12px; }
   .venue-credit { font-size: 11px; opacity: .6; margin-top: 8px; }
   @media (max-width: 640px) { .venue-photos { grid-template-columns: 1fr; } }
+
+  /* ═════ 2027 polish ═════ */
+  .sr-only { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+
+  /* 6. nav as command menu */
+  .nav-links a { position: relative; padding-left: 14px; }
+  .nav-links a::before {
+    content: '▶'; position: absolute; left: 0; top: 50%; transform: translateY(-50%);
+    font-size: 8px; color: var(--accent); opacity: 0;
+  }
+  .nav-links a.active { color: var(--text); }
+  .nav-links a.active::before { opacity: 1; animation: cursorBlink .8s steps(2) infinite; }
+  .nav-right { display: flex; align-items: center; gap: 10px; }
+  .sound-toggle {
+    white-space: nowrap;
+    min-height: 32px; padding: 0 10px; cursor: pointer; border: 0;
+    background: var(--panel-2); color: var(--text-dim);
+    font-family: 'Press Start 2P', 'DotGothic16', monospace; font-size: 8px;
+    box-shadow: inset 0 0 0 2px var(--px);
+  }
+  .sound-toggle[aria-pressed="true"] { color: var(--accent); }
+
+  /* 2. countdown */
+  .countdown {
+    margin: 0 auto 16px; padding: 10px 14px; display: inline-flex; align-items: baseline; gap: 8px;
+    background: #080b18; box-shadow: inset 0 0 0 2px var(--accent);
+    font-family: var(--font-head); font-size: 13px; color: var(--text-dim);
+  }
+  .countdown b {
+    font-family: 'Press Start 2P', 'DotGothic16', monospace; font-weight: 400;
+    font-size: clamp(20px, 5vw, 28px); color: var(--accent);
+    text-shadow: 2px 2px 0 rgba(0,0,0,.6);
+  }
+
+  /* 2. world map */
+  .world-map {
+    position: relative; margin: 6px 0 18px; padding: 12px;
+    background: #0a1a2e;
+    box-shadow: inset 0 0 0 3px var(--px), inset 0 0 0 5px var(--px-l), inset 0 0 0 8px var(--px);
+  }
+  .world-map svg { display: block; width: 100%; height: auto; shape-rendering: crispEdges; image-rendering: pixelated; }
+  .world-map text { font-family: 'DotGothic16', monospace; fill: #fffdf0; }
+  .world-map .pin { animation: pinBob 1s steps(2) infinite; }
+  @keyframes pinBob { 50% { transform: translateY(-3px); } }
+  .world-map .train { animation: trainRun 6s steps(24) infinite; }
+  @keyframes trainRun { from { transform: translateX(0); } to { transform: translateX(196px); } }
+  .map-legend { font-size: 12.5px; color: var(--text-dim); margin-top: 8px; text-align: center; }
+
+  /* 1. venue photos in RPG windows */
+  .venue-photos figure {
+    position: relative; border: 0; padding: 10px 10px 0;
+    background: var(--panel);
+    box-shadow: inset 0 0 0 3px var(--px), inset 0 0 0 6px var(--px-l), inset 0 0 0 9px var(--px), 0 8px 0 rgba(0,0,0,.35);
+  }
+  .venue-photos .ph { position: relative; overflow: hidden; }
+  .venue-photos img { filter: saturate(.85) contrast(1.05); }
+  .venue-photos .ph::after {
+    content: ''; position: absolute; inset: 0; pointer-events: none;
+    background:
+      repeating-linear-gradient(0deg, rgba(0,0,0,.22) 0 1px, transparent 1px 3px),
+      radial-gradient(ellipse at center, transparent 55%, rgba(8,11,24,.55) 100%);
+  }
+  .venue-photos figcaption {
+    opacity: 1; padding: 8px 4px 10px; text-align: left;
+    font-family: var(--font-head); font-size: 13px; color: var(--text);
+  }
+  .venue-photos figcaption::before { content: '▶ '; color: var(--accent); }
+  .venue-photos .loc {
+    position: absolute; top: 18px; left: 18px; z-index: 2;
+    padding: 4px 10px; background: rgba(8,11,24,.85);
+    box-shadow: inset 0 0 0 2px var(--px-l);
+    font-family: var(--font-head); font-size: 12px; color: var(--accent);
+  }
+
+  /* 3. mystery blocks for guests */
+  .mystery-row { display: flex; justify-content: center; gap: 18px; margin: 4px 0 18px; flex-wrap: wrap; }
+  .mystery {
+    width: 64px; height: 64px; border: 0; cursor: pointer;
+    font-family: 'Press Start 2P', monospace; font-size: 24px; color: #fff6c8;
+    background: #d8a020;
+    box-shadow: inset 0 0 0 3px var(--px), inset 4px 4px 0 6px #f6d75a, inset -4px -4px 0 6px #9a6a10;
+    text-shadow: 2px 2px 0 #5a3a00;
+    animation: mysteryGlow 1.6s steps(2) infinite;
+  }
+  .mystery:nth-child(2) { animation-delay: .4s; }
+  .mystery:nth-child(3) { animation-delay: .8s; }
+  @keyframes mysteryGlow { 50% { filter: brightness(1.18); } }
+  .mystery.bump { animation: bump .25s steps(3); }
+  @keyframes bump { 50% { transform: translateY(-14px); } }
+  .mystery-msg { min-height: 1.8em; font-family: var(--font-head); color: var(--accent); }
+
+  /* 3. preparation gauge */
+  .gauge { margin-top: 22px; padding: 16px 18px; background: var(--panel); box-shadow: inset 0 0 0 3px var(--px), inset 0 0 0 5px var(--px-l); }
+  .gauge-head { display: flex; justify-content: space-between; font-family: 'Press Start 2P', 'DotGothic16', monospace; font-size: 9px; color: var(--accent-2); margin-bottom: 10px; }
+  .gauge-head b { color: var(--accent); font-weight: 400; }
+  .gauge-bar { display: grid; grid-template-columns: repeat(5, 1fr); gap: 4px; height: 16px; margin-bottom: 12px; }
+  .gauge-bar i { background: #080b18; box-shadow: inset 0 0 0 2px var(--px); }
+  .gauge-bar i.on { background: linear-gradient(180deg, #ffe98a 0 40%, var(--accent) 40% 100%); }
+  .gauge-list { display: flex; flex-wrap: wrap; gap: 6px 16px; list-style: none; font-size: 12.5px; color: var(--text-dim); }
+  .gauge-list li::before { content: '□ '; color: var(--text-dim); }
+  .gauge-list li.done { color: var(--text); }
+  .gauge-list li.done::before { content: '■ '; color: var(--accent); }
+
+  /* 3. locked schedule */
+  .days { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 14px; text-align: left; }
+  .day { padding: 14px 16px; background: var(--panel-2); box-shadow: inset 0 0 0 3px var(--px); }
+  .day h3 { font-family: var(--font-head); font-size: 15px; color: var(--accent); margin-bottom: 8px; }
+  .day ul { list-style: none; }
+  .day li { font-family: var(--font-head); font-size: 13px; color: var(--text-dim); padding: 6px 0; border-bottom: 1px dashed var(--edge-dim); }
+  .day li:last-child { border-bottom: 0; }
+  .day li span { display: inline-block; width: 4.5em; color: var(--accent-2); }
+  @media (max-width: 640px) { .days { grid-template-columns: 1fr; } }
+
+  /* 4. scroll reveal */
+  .js .reveal { opacity: 0; transform: translateY(18px); transition: opacity .4s steps(4), transform .4s steps(4); }
+  .js .reveal.in { opacity: 1; transform: none; }
+  .tw-out .tw-caret { display: inline-block; width: .5em; background: var(--accent); animation: cursorBlink .6s steps(1) infinite; }
+
+  /* 7. voices as NPC dialogue */
+  .npc-box {
+    position: relative; cursor: pointer; user-select: none;
+    padding: 22px 24px 18px; min-height: 170px;
+    background: var(--panel);
+    box-shadow: inset 0 0 0 4px var(--px), inset 0 0 0 8px var(--px-l), inset 0 0 0 12px var(--px);
+    display: flex; flex-direction: column;
+  }
+  .npc-name { font-family: var(--font-head); font-size: 12px; color: var(--accent-2); margin-bottom: 8px; }
+  .npc-text { flex: 1; font-family: var(--font-body); font-weight: 600; font-size: 16px; line-height: 1.9; color: var(--text); }
+  .npc-ctrl { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-top: 12px; }
+  .npc-ctrl button {
+    border: 0; cursor: pointer; padding: 6px 12px; background: var(--panel-2); color: var(--text);
+    font-family: 'Press Start 2P', 'DotGothic16', monospace; font-size: 9px; box-shadow: inset 0 0 0 2px var(--px);
+  }
+  .npc-ctrl button:hover { color: var(--accent); }
+  .npc-count { font-family: 'Press Start 2P', monospace; font-size: 9px; color: var(--text-dim); }
+  .npc-next-mark { color: var(--accent); animation: bob 1s steps(2) infinite; display: inline-block; }
+  .voices.paged { display: none; }
+
+  /* 8. status screen party card */
+  .p-stats { display: grid; grid-template-columns: auto 1fr; gap: 2px 10px; margin: 6px 0 4px; font-size: 12px; }
+  .p-stats dt { font-family: 'Press Start 2P', 'DotGothic16', monospace; font-size: 8px; color: var(--accent-2); padding-top: 3px; }
+  .p-stats dd { color: var(--text); }
+  .p-bar { display: inline-block; vertical-align: middle; width: 90px; height: 8px; background: #080b18; box-shadow: inset 0 0 0 1px var(--px-l); position: relative; }
+  .p-bar::after { content: ''; position: absolute; inset: 2px; right: var(--empty, 2px); background: var(--c, #6cae3e); }
+
+  .tba-panel > img[alt="???"] { display: block; margin-left: auto; margin-right: auto; }
+
+  /* staff roll */
+  .credits { padding: 30px 20px; text-align: center; background: #080b18; box-shadow: inset 0 0 0 3px var(--px), inset 0 0 0 5px var(--px-l); }
+  .credits ul { list-style: none; display: flex; flex-direction: column; gap: 18px; }
+  .credits li { font-family: var(--font-head); font-size: 17px; color: var(--text); }
+  .credits li a { color: var(--accent); text-decoration: none; }
+  .credits li a:hover { text-decoration: underline; }
+  .credits li span { display: block; font-family: var(--font-body); font-size: 12px; color: var(--text-dim); margin-top: 2px; }
+
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .js .reveal { opacity: 1; transform: none; }
+  }
 </style>
 </head>
 <body data-skin="pixel">
@@ -514,11 +677,16 @@
       <li><a href="#details">Details</a></li>
       <li><a href="#speakers">Guests</a></li>
       <li><a href="#schedule">Quest Log</a></li>
+      <li><a href="#venue">Map</a></li>
       <li><a href="#team">Party</a></li>
       <li><a href="#sponsor">Guild</a></li>
+      <li><a href="#thanks">Thanks</a></li>
       <li><a href="#archives">Archives</a></li>
     </ul>
-    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" onclick="document.getElementById('primary-navigation').classList.toggle('open')">MENU</button>
+    <div class="nav-right">
+      <button class="sound-toggle" id="sound-toggle" type="button" aria-pressed="false" title="効果音">♪ OFF</button>
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation">MENU</button>
+    </div>
   </div>
 </nav>
 
@@ -558,6 +726,7 @@
         <div class="m-tag"><span class="m-k">DATE</span><span class="m-v">2027.8.18–19</span></div>
         <div class="m-tag"><span class="m-k">VENUE</span><span class="m-v">TAKAO NE</span></div>
       </div>
+      <div class="countdown" id="countdown" aria-live="polite">冒険開始まで あと <b id="cd-days">---</b> 日</div>
       <div class="menu-list">
         <a href="#details" class="menu-item primary"><span class="cursor">▶</span>EVENT DETAILS</a>
         <a href="#concept" class="menu-item"><span class="cursor"></span>ABOUT</a>
@@ -578,7 +747,7 @@
       <div class="dl-port"><img src="img/white_logo.png" alt=""></div>
       <div class="dl-main">
         <span class="dl-name">STUDEMIA</span>
-        <div class="dl-text">ようこそ。ここは、専門の違う仲間と一緒に知を旅する場所です。</div>
+        <div class="dl-text" data-tw>ようこそ。ここは、専門の違う仲間と一緒に知を旅する場所です。</div>
       </div>
     </div>
 
@@ -592,17 +761,17 @@
     </div>
 
     <div class="pillars">
-      <div class="pillar">
+      <div class="pillar reveal">
         <div class="p-num">— 01</div>
         <h3>俯瞰する</h3>
         <p>学問それぞれが持つ限界性を認識し、異分野が交わる足場をつくる。自分の探究の〈背景（何を参照とするか）〉と〈切り口（どう考えるか）〉を、少しずつ広げる時間。</p>
       </div>
-      <div class="pillar">
+      <div class="pillar reveal">
         <div class="p-num">— 02</div>
         <h3>レファレンスとカウンターを付ける</h3>
         <p>登壇者の抽象的な話に、参加者みんなで参照や反論を付けていく。聞きたいことをすぐ聞き、隣の人と話す。リアルタイムの空気感のなかでしか起こらない解釈を大切にする。</p>
       </div>
-      <div class="pillar">
+      <div class="pillar reveal">
         <div class="p-num">— 03</div>
         <h3>具体に落として内在化する</h3>
         <p>抽象論を多様なバックグラウンドの参加者が具体に落とし込み、自分のものにしていく。先人がすでに掘った問いに行き着いたときも、そこから一段超えるためのアナロジーをつくる。</p>
@@ -637,6 +806,13 @@
         </div>
       </div>
     </section>
+    <div class="gauge reveal">
+      <div class="gauge-head"><span>PREPARATION</span><b>2 / 5</b></div>
+      <div class="gauge-bar" aria-hidden="true"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></div>
+      <ul class="gauge-list">
+        <li class="done">日程</li><li class="done">会場</li><li>ゲスト</li><li>スケジュール</li><li>参加フォーム</li>
+      </ul>
+    </div>
   </section>
 
   <div class="divider"><hr></div>
@@ -650,7 +826,13 @@
       <img src="img/tiles/torch-fire.png" alt="" style="position:absolute; top:-16px; right:6px; width:30px; image-rendering:pixelated; filter:drop-shadow(0 0 8px rgba(255,150,60,.6));">
       <img src="img/tiles/boss-silhouette.png" alt="???" style="width:96px; image-rendering:pixelated; margin-bottom:12px; filter:brightness(0.15) drop-shadow(0 0 14px rgba(255,40,40,.65)); animation:blink 2.4s steps(2) infinite;">
       <span class="tba-badge">??? — LOCKED</span>
-      <p>ゲストスピーカーは決定次第お知らせします。</p>
+      <div class="mystery-row">
+        <button class="mystery" type="button" aria-label="ひみつのゲスト">?</button>
+        <button class="mystery" type="button" aria-label="ひみつのゲスト">?</button>
+        <button class="mystery" type="button" aria-label="ひみつのゲスト">?</button>
+      </div>
+      <p class="mystery-msg" id="mystery-msg" aria-live="polite"></p>
+      <p data-tw>ゲストスピーカーは決定次第お知らせします。</p>
     </div>
   </section>
 
@@ -661,8 +843,12 @@
     <div class="section-label">// quest log</div>
     <h2 class="pixel-h">SCHEDULE</h2>
     <div class="panel-block tba-panel">
-      <span class="tba-badge">QUEST LOG — EMPTY</span>
-      <p>スケジュールは決まり次第公開します。</p>
+      <span class="tba-badge">QUEST LOG — LOCKED</span>
+      <div class="days">
+        <div class="day"><h3>DAY 1 — 8/18（水）</h3><ul><li><span>昼</span>集合・オープニング</li><li><span>午後</span>??? のクエスト</li><li><span>夜</span>??? のクエスト</li></ul></div>
+        <div class="day"><h3>DAY 2 — 8/19（木）</h3><ul><li><span>朝</span>??? のクエスト</li><li><span>午後</span>??? のクエスト</li><li><span>夕</span>クロージング・解散</li></ul></div>
+      </div>
+      <p data-tw>詳しいスケジュールは決まり次第公開します。</p>
     </div>
   </section>
 
@@ -675,9 +861,37 @@
     <div class="panel-block venue-panel">
       <span class="tba-badge">MAP — タカオネ / TAKAO NE</span>
       <p class="venue-addr">〒193-0844 東京都八王子市高尾町2264<br>京王高尾線「高尾山口駅」徒歩1分</p>
+      <div class="world-map reveal">
+        <svg viewBox="0 0 320 150" role="img" aria-label="新宿から京王線で高尾山口駅へ向かう地図。タカオネは高尾山のふもと、駅から徒歩1分。">
+          <rect x="0" y="0" width="320" height="150" fill="#14325a"/>
+          <rect x="0" y="96" width="320" height="54" fill="#3f7a2a"/>
+          <rect x="0" y="96" width="320" height="4" fill="#5c9c38"/>
+          <!-- city -->
+          <g fill="#8ecbe6"><rect x="18" y="66" width="10" height="30"/><rect x="30" y="56" width="12" height="40"/><rect x="44" y="72" width="8" height="24"/></g>
+          <g fill="#14325a"><rect x="21" y="70" width="2" height="2"/><rect x="34" y="62" width="2" height="2"/><rect x="34" y="70" width="2" height="2"/><rect x="47" y="78" width="2" height="2"/></g>
+          <!-- Mt. Takao (stepped) -->
+          <polygon fill="#2c5a1e" points="214,96 226,96 226,88 234,88 234,78 242,78 242,68 250,68 250,58 258,58 258,48 270,48 270,58 278,58 278,68 286,68 286,78 294,78 294,88 304,88 304,96"/>
+          <polygon fill="#477d2b" points="250,68 258,68 258,58 262,58 262,96 250,96"/>
+          <!-- rail -->
+          <rect x="40" y="114" width="208" height="4" fill="#c99b55"/>
+          <g fill="#8c6437"><rect x="48" y="113" width="2" height="6"/><rect x="80" y="113" width="2" height="6"/><rect x="112" y="113" width="2" height="6"/><rect x="144" y="113" width="2" height="6"/><rect x="176" y="113" width="2" height="6"/><rect x="208" y="113" width="2" height="6"/><rect x="240" y="113" width="2" height="6"/></g>
+          <g class="train"><rect x="40" y="106" width="16" height="8" fill="#f3f4e8"/><rect x="42" y="108" width="3" height="3" fill="#14325a"/><rect x="48" y="108" width="3" height="3" fill="#14325a"/><rect x="40" y="112" width="16" height="2" fill="#e05050"/></g>
+          <!-- stations -->
+          <rect x="34" y="110" width="12" height="12" fill="#fffdf0"/><rect x="37" y="113" width="6" height="6" fill="#14325a"/>
+          <rect x="242" y="110" width="12" height="12" fill="#f6d75a"/><rect x="245" y="113" width="6" height="6" fill="#14325a"/>
+          <text x="22" y="140" font-size="10">新宿</text>
+          <text x="214" y="140" font-size="10">高尾山口</text>
+          <text x="248" y="40" font-size="9">高尾山</text>
+          <text x="112" y="104" font-size="9" fill="#f6d75a">京王線 約50分</text>
+          <!-- pin -->
+          <g class="pin"><rect x="244" y="84" width="8" height="8" fill="#e05050"/><rect x="246" y="92" width="4" height="4" fill="#e05050"/><rect x="246" y="86" width="2" height="2" fill="#fff"/></g>
+          <text x="186" y="80" font-size="9" fill="#f6d75a">タカオネ ▶</text>
+        </svg>
+        <p class="map-legend">新宿から京王線で約50分。高尾山口駅を出てすぐ、高尾山のふもとが冒険の拠点です。</p>
+      </div>
       <div class="venue-photos">
-        <figure><img src="img/takaone_cafe.jpg" alt="タカオネのカフェ＆ダイニング" loading="lazy"><figcaption>Cafe &amp; Dining</figcaption></figure>
-        <figure><img src="img/takaone_room.jpg" alt="タカオネの客室" loading="lazy"><figcaption>Room</figcaption></figure>
+        <figure class="reveal"><div class="ph"><span class="loc">📍 タカオネ</span><img src="img/takaone_cafe.jpg" alt="タカオネのカフェ＆ダイニング" loading="lazy"></div><figcaption>宿屋の食堂 — Cafe &amp; Dining</figcaption></figure>
+        <figure class="reveal"><div class="ph"><span class="loc">📍 タカオネ</span><img src="img/takaone_room.jpg" alt="タカオネの客室" loading="lazy"></div><figcaption>宿屋の寝室 — Room</figcaption></figure>
       </div>
       <div class="venue-map"><iframe src="https://maps.google.com/maps?q=%E3%82%BF%E3%82%AB%E3%82%AA%E3%83%8D%20%E5%85%AB%E7%8E%8B%E5%AD%90%E5%B8%82%E9%AB%98%E5%B0%BE%E7%94%BA2264&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="タカオネ 地図"></iframe></div>
       <p class="venue-credit">写真: <a href="https://takaone.jp/hotel" target="_blank" rel="noopener">タカオネ公式サイト</a></p>
@@ -691,12 +905,18 @@
     <div class="section-label">// party</div>
     <h2 class="pixel-h"><img src="img/tiles/hero.png" alt="" style="width:26px; vertical-align:-6px; image-rendering:pixelated; margin-right:8px;">ORGANISING TEAM</h2>
     <div class="party-grid">
-      <div class="party-card">
+      <div class="party-card reveal">
         <div class="p-badge"><img src="img/shimizu.jpg" alt="清水 紘輔"></div>
         <div class="p-info">
           <div class="p-role">GENERAL CHAIR</div>
           <div class="p-name">清水 紘輔</div>
-          <div class="p-sub">筑波大学 情報学群情報メディア創成学類 / HCI・XR</div>
+          <div class="p-sub">筑波大学 情報学群情報メディア創成学類</div>
+          <dl class="p-stats">
+            <dt>JOB</dt><dd>主催者</dd>
+            <dt>SKILL</dt><dd>HCI・XR</dd>
+            <dt>HP</dt><dd><span class="p-bar" aria-hidden="true"></span></dd>
+            <dt>MP</dt><dd><span class="p-bar" style="--c:#8ecbe6; --empty:22px" aria-hidden="true"></span></dd>
+          </dl>
           <div class="p-social"><a href="https://x.com/ksk432smz" target="_blank" rel="noopener">@ksk432smz</a></div>
         </div>
       </div>
@@ -718,7 +938,7 @@
       </p>
     </div>
 
-    <div class="chest-reveal">
+    <div class="chest-reveal reveal">
       <img class="chest-icon" src="img/tiles/chest-closed.png" alt="">
       <div class="chest-window">
         <p class="chest-title">ご支援プラン</p>
@@ -849,6 +1069,24 @@
   <div class="divider"><hr></div>
 
   <!-- ── Archives ── -->
+  <!-- ── Special Thanks (staff roll) ── -->
+  <section id="thanks">
+    <div class="section-label">// staff roll</div>
+    <h2 class="pixel-h"><img src="img/tiles/gem-blue.png" alt="" style="width:24px; vertical-align:-5px; image-rendering:pixelated; margin-right:8px;">SPECIAL THANKS</h2>
+    <div class="credits reveal">
+      <ul>
+        <li><a href="https://harashima-lab.jp/" target="_blank" rel="noopener">原島 博</a> 氏<span>東京大学 名誉教授</span></li>
+        <li><a href="https://researchmap.jp/kaz_hayashi" target="_blank" rel="noopener">林 和弘</a> 氏<span>文部科学省 NISTEP</span></li>
+        <li>鹿野 豊 氏<span>筑波大学 システム情報系 教授</span></li>
+        <li><a href="https://www.e-board.jp/consultant/kendowatanabe/" target="_blank" rel="noopener">渡辺 健堂</a> 氏<span>学術バー・株式会社エグゼクティブ・ボード</span></li>
+        <li><a href="https://scrapbox.io/blu3mo-public/" target="_blank" rel="noopener">青山 柊太朗</a> 氏</li>
+        <li><a href="https://shodaitanaka.com/jpn/" target="_blank" rel="noopener">田中 翔大</a> 氏</li>
+      </ul>
+    </div>
+  </section>
+
+  <div class="divider"><hr></div>
+
   <section id="archives">
     <div class="section-label">// archives</div>
     <h2 class="pixel-h"><img src="img/tiles/sign-post.png" alt="" style="width:24px; vertical-align:-5px; image-rendering:pixelated; margin-right:8px;">ARCHIVES</h2>
@@ -929,6 +1167,149 @@
     } catch (err) {
       revealAll();
     }
+  })();
+
+  /* ═════ 2027 polish ═════ */
+  document.documentElement.classList.add('js');
+  var REDUCED = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* 11. sound (off by default, remembered) */
+  var Sound = (function () {
+    var ctx = null, on = false, btn = document.getElementById('sound-toggle');
+    try { on = localStorage.getItem('sd27-sound') === 'on'; } catch (e) {}
+    function paint() { btn.setAttribute('aria-pressed', on); btn.textContent = on ? '♪ ON' : '♪ OFF'; }
+    function tone(freq, dur, when) {
+      if (!on) return;
+      if (!ctx) { var AC = window.AudioContext || window.webkitAudioContext; if (!AC) return; ctx = new AC(); }
+      var t = ctx.currentTime + (when || 0), o = ctx.createOscillator(), g = ctx.createGain();
+      o.type = 'square'; o.frequency.value = freq;
+      g.gain.setValueAtTime(.05, t); g.gain.exponentialRampToValueAtTime(.0001, t + dur);
+      o.connect(g); g.connect(ctx.destination); o.start(t); o.stop(t + dur);
+    }
+    btn.addEventListener('click', function () {
+      on = !on; try { localStorage.setItem('sd27-sound', on ? 'on' : 'off'); } catch (e) {}
+      paint(); if (on) { tone(660, .08); tone(990, .1, .08); }
+    });
+    paint();
+    return {
+      blip: function () { tone(880, .05); },
+      select: function () { tone(660, .06); tone(1320, .08, .06); },
+      tick: function () { tone(1200, .015); },
+      bump: function () { tone(520, .06); tone(780, .09, .06); }
+    };
+  })();
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest('a, summary, .npc-ctrl button, .nav-toggle');
+    if (a) Sound.select();
+  });
+
+  /* nav toggle + 6. active cursor */
+  (function () {
+    var toggle = document.getElementById('nav-toggle'), list = document.getElementById('primary-navigation');
+    toggle.addEventListener('click', function () {
+      var open = list.classList.toggle('open'); toggle.setAttribute('aria-expanded', open);
+    });
+    list.addEventListener('click', function (e) {
+      if (e.target.closest('a')) { list.classList.remove('open'); toggle.setAttribute('aria-expanded', false); }
+    });
+    var links = Array.prototype.slice.call(list.querySelectorAll('a'));
+    var secs = links.map(function (a) { return document.querySelector(a.getAttribute('href')); });
+    function update() {
+      var y = window.scrollY + 120, cur = -1;
+      secs.forEach(function (s, i) { if (s && s.offsetTop <= y) cur = i; });
+      links.forEach(function (a, i) { a.classList.toggle('active', i === cur); if (i === cur) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current'); });
+    }
+    window.addEventListener('scroll', update, { passive: true }); update();
+  })();
+
+  /* 2. countdown (JST) */
+  (function () {
+    var el = document.getElementById('countdown'), d = document.getElementById('cd-days');
+    var start = Date.UTC(2027, 7, 17, 15), end = Date.UTC(2027, 7, 19, 15);
+    var now = Date.now();
+    if (now >= end) { el.textContent = '冒険の記録は アーカイブで！'; return; }
+    if (now >= start) { el.textContent = '冒険の 真っ最中！'; return; }
+    d.textContent = Math.ceil((start - now) / 86400000);
+  })();
+
+  /* 4. typewriter */
+  function typeInto(el, text, done) {
+    el.innerHTML = '<span class="sr-only"></span><span class="tw-out" aria-hidden="true"></span>';
+    el.firstChild.textContent = text;
+    var out = el.lastChild;
+    if (REDUCED) { out.textContent = text; if (done) done(); return function () {}; }
+    var i = 0, caret = document.createElement('span'); caret.className = 'tw-caret'; caret.innerHTML = '&nbsp;';
+    var timer = setInterval(function () {
+      i++; out.textContent = text.slice(0, i); out.appendChild(caret);
+      if (i % 3 === 0) Sound.tick();
+      if (i >= text.length) { clearInterval(timer); caret.remove(); if (done) done(); }
+    }, 38);
+    return function () { clearInterval(timer); out.textContent = text; if (done) done(); };
+  }
+
+  /* 4. reveal + typewriter on scroll */
+  (function () {
+    var revs = document.querySelectorAll('.reveal'), tws = document.querySelectorAll('[data-tw]');
+    var texts = new Map();
+    tws.forEach(function (el) { texts.set(el, el.textContent); });
+    if (REDUCED || !('IntersectionObserver' in window)) {
+      revs.forEach(function (el) { el.classList.add('in'); }); return;
+    }
+    var io = new IntersectionObserver(function (items) {
+      items.forEach(function (it) {
+        if (!it.isIntersecting) return;
+        var el = it.target; io.unobserve(el);
+        if (el.hasAttribute('data-tw')) typeInto(el, texts.get(el));
+        else el.classList.add('in');
+      });
+    }, { threshold: .2 });
+    revs.forEach(function (el) { io.observe(el); });
+    tws.forEach(function (el) { el.innerHTML = '&nbsp;'; io.observe(el); });
+  })();
+
+  /* 3. mystery blocks */
+  (function () {
+    var msg = document.getElementById('mystery-msg');
+    var lines = ['まだ ひみつ！', 'ゲストは 交渉中だ…', 'つづきは 続報で！'];
+    document.querySelectorAll('.mystery').forEach(function (b, i) {
+      b.addEventListener('click', function () {
+        b.classList.remove('bump'); void b.offsetWidth; b.classList.add('bump');
+        Sound.bump(); msg.textContent = lines[i % lines.length];
+      });
+    });
+  })();
+
+  /* 7. voices → NPC dialogue pager */
+  (function () {
+    var wrap = document.querySelector('#voices .voices');
+    if (!wrap) return;
+    var data = Array.prototype.map.call(wrap.querySelectorAll('.voice'), function (v) {
+      return { q: v.querySelector('blockquote').textContent.trim(), n: v.querySelector('.voice-note').textContent.replace(/^—\s*/, '') };
+    });
+    if (!data.length) return;
+    wrap.classList.add('paged');
+    var box = document.createElement('div');
+    box.className = 'npc-box'; box.setAttribute('role', 'region'); box.setAttribute('aria-label', '過去の合宿の言葉');
+    box.innerHTML = '<div class="npc-name"></div><p class="npc-text" aria-live="polite"></p>' +
+      '<div class="npc-ctrl"><button type="button" data-d="-1">◀ もどる</button><span class="npc-count"></span>' +
+      '<button type="button" data-d="1">つぎへ <span class="npc-next-mark">▼</span></button></div>';
+    wrap.parentNode.insertBefore(box, wrap.nextSibling);
+    var name = box.querySelector('.npc-name'), text = box.querySelector('.npc-text'), count = box.querySelector('.npc-count');
+    var idx = 0, skip = null, typing = false;
+    function show(i) {
+      idx = (i + data.length) % data.length;
+      name.textContent = data[idx].n; count.textContent = (idx + 1) + ' / ' + data.length;
+      typing = true; skip = typeInto(text, data[idx].q, function () { typing = false; });
+    }
+    function go(d) { if (typing && skip) { skip(); return; } show(idx + d); }
+    box.addEventListener('click', function (e) {
+      var b = e.target.closest('button'); go(b ? +b.getAttribute('data-d') : 1);
+    });
+    var started = false;
+    var io = 'IntersectionObserver' in window ? new IntersectionObserver(function (it) {
+      if (it[0].isIntersecting && !started) { started = true; show(0); io.disconnect(); }
+    }, { threshold: .4 }) : null;
+    if (io) io.observe(box); else show(0);
   })();
 </script>
 
